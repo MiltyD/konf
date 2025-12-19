@@ -1,0 +1,20 @@
+program:
+  - op: load
+    arg: 7
+  - op: write
+    arg: 10
+
+  - op: load
+    arg: 3
+  - op: write
+    arg: 11
+
+  - op: load
+    arg: 20
+  - op: load
+    arg: 10
+  - op: read
+  - op: load
+    arg: 11
+  - op: read
+  - op: or
