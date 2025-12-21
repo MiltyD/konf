@@ -3,7 +3,7 @@
 # python uvm-asm.py -i uvm-input.yaml -o uvm-output.bin
 
 import argparse
-import yaml
+
 
 
 def mask(n):
